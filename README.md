@@ -2,7 +2,7 @@
 
 **A structured study system for the Claude Certified Architect Foundations (CCA-F) exam, built for non-technical professionals using Claude's Cowork mode.**
 
-Created by [Paola](https://linkedin.com/in/YOUR-HANDLE) — a fractional PM who built this system while going through the Claude Partner Network certification herself.
+Created by [Paola](https://www.linkedin.com/in/paolamariesantiago/) — a fractional PM who built this system while going through the Claude Partner Network certification herself.
 
 ---
 
@@ -159,6 +159,6 @@ Found a better way to explain a concept? Discovered a weak spot pattern that isn
 
 ## About
 
-Built by [Paola]([https://www.linkedin.com/in/paolamariesantiago/]), a fractional PM in the Claude Partner Network. This system was developed while actually studying for the CCA-F exam using Claude's Cowork mode — not as a theoretical exercise.
+Built by [Paola](https://www.linkedin.com/in/paolamariesantiago/), a fractional PM in the Claude Partner Network. This system was developed while actually studying for the CCA-F exam using Claude's Cowork mode — not as a theoretical exercise.
 
-Questions? connect on [LinkedIn](https://linkedin.com/in/paolamariesantiago/)).
+Questions? [Open an issue](https://github.com/paolasantiago17/ccaf-study-system-/issues) or connect on [LinkedIn](https://www.linkedin.com/in/paolamariesantiago/).
